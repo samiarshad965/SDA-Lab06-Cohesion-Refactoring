@@ -11,12 +11,13 @@
 **Answer:** The HostelSuperSystem has Coincidental Cohesion because it contains different and unrelated responsibilities in one class. Room allocation, food preparation, electricity billing, Wi-Fi repair, and salary calculation have no direct connection with each other. Making changes in one function may affect other parts of the system and make maintenance difficult. Dividing this class into smaller modules will make the software easier to understand, update, and maintain.
 **Step 1.3:** Create High-Cohesion Groups
 **Answer:** The HostelSuperSystem is divided into four separate classes. Each class contains related attributes and operations according to its responsibility.
-Table 1: Class Grouping
-No.	New Class Name	Attributes (Data Stored)	Operations (Tasks Performed)
-1	RoomAllocation	studentName, studentRollNo, roomNumber	assignRoomToStudent()
-2	MessManagement	breakfastMenu, vegetableStockKg	cookDailyBreakfast(), orderVegetablesFromMarket()
-3	FinanceManagement	electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay	generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt()
-4	FacilityManagement	wifiRouterStatus	issueGymMembershipCard(), repairBrokenWiFiRouter()
+### Table 1: Class Grouping
+| No. | New Class Name | Attributes (Data Stored) | Operations (Tasks Performed) |
+| --- | --- | --- | --- |
+| 1 | RoomAllocation | studentName, studentRollNo, roomNumber | assignRoomToStudent() |
+| 2 | MessManagement | breakfastMenu, vegetableStockKg | cookDailyBreakfast(), orderVegetablesFromMarket() |
+| 3 | FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() |
+| 4 | FacilityMaintenance | wifiRouterStatus | issueGymMembershipCard(), repairBrokenWifiRouter() |
 
 # Embedded Previews of UML Diagrams
 
