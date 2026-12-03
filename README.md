@@ -4,7 +4,7 @@
 **Course:** Software Design & Architecture  
 **Semester:** 3rd
 
-## Task 1: Cohesion Diagnosis & Department Grouping# 
+## Task 1: Cohesion Diagnosis & Department Grouping##
 **Step 1.1:** Identify the Current Cohesion Level
 
 **Answer:** The current cohesion level of HostelSuperSystem is “Coincidental Cohesion” because it contains different and unrelated operations in one single class.
