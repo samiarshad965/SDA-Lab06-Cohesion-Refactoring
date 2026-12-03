@@ -19,6 +19,14 @@
 | 3 | FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() |
 | 4 | FacilityMaintenance | wifiRouterStatus | issueGymMembershipCard(), repairBrokenWifiRouter() |
 
+### Table 2: Cohesion Types
+| No. | Class Name | Cohesion Type | Reason |
+| --- | --- | --- | --- |
+| 1 | RoomAllocation | Functional Cohesion | All operations are related to student room allocation |
+| 2 | MessManagement | Informational Cohesion | It manages food-related data and operations |
+| 3 | FinanceAndBilling | Informational Cohesion | It manages financial data and related operations |
+| 4 | FacilityMaintenance | Informational Cohesion | It manages hostel facilities and maintenance-related operations |
+
 # Embedded Previews of UML Diagrams
 
  ![before](Task%202%20Class%20Diagram%20before%20Refactoring.drawio.png)
