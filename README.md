@@ -9,12 +9,12 @@
 
 **Embedded Previews of UML Diagrams**
 
-![before](Task%202%20Class%20Diagram%20before%20Refactoring.drawio.png)
+1) ![before](Task%202%20Class%20Diagram%20before%20Refactoring.drawio.png)
 
 
 
 
-![after](Task%202%20Class%20Diagram%20after%20Refactoring.drawio.png)
+2) ![after](Task%202%20Class%20Diagram%20after%20Refactoring.drawio.png)
 
 
 
