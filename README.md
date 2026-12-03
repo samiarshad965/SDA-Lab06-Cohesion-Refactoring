@@ -12,7 +12,7 @@
 
 ![after](Task%202%20Class%20Diagram%20after%20Refactoring.drawio.png)
 
-![Task%203%20Mess%20Management%20UML%20Diagram.drawio.png]
+![Task 3][Task%203%20Mess%20Management%20UML%20Diagram.drawio.png]
 
 
 
